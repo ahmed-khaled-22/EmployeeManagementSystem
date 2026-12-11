@@ -11,7 +11,9 @@
         <!-- Sidebar Navidation Menus--><span class="heading">Main</span>
         <ul class="list-unstyled">
                 <li class="{{ request()->is('dashboard') ? 'active' : '' }}" ><a href="{{ route('dashboard') }}"> <i class="icon-home"></i>Home </a></li>
-                <li class="{{ request()->is('dashboard/company*') ? 'active' : '' }}" ><a href="{{ route('companies.index') }} "> <i class="icon-grid"></i>Companies </a></li>
+                <li class="{{ request()->is('dashboard/companies*') ? 'active' : '' }}" ><a href="{{ route('companies.index') }} "> <i class="icon-grid"></i>Companies </a></li>
+                <li class="{{ request()->is('dashboard/departments*') ? 'active' : '' }}" ><a href="{{ route('departments.index') }} "> <i class="icon-grid"></i>Departments </a></li>
+                <li class="{{ request()->is('dashboard/employees*') ? 'active' : '' }}" ><a href="{{ route('employees.index') }} "> <i class="icon-grid"></i>Employees </a></li>
                 <li><a href="charts.html"> <i class="fa fa-bar-chart"></i>Charts </a></li>
                 <li><a href="forms.html"> <i class="icon-padnote"></i>Forms </a></li>
                 <li><a href="#exampledropdownDropdown" aria-expanded="false" data-toggle="collapse"> <i class="icon-windows"></i>Example dropdown </a>
